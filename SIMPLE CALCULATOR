@@ -1,0 +1,46 @@
+#include<iostream>
+#include<cmath>
+
+using namespace std;
+
+int main() {
+    cout << "this is the simple calculator" << endl;
+    int a, b;
+    cout << "enter two numbers a and b" << endl;
+    cin >> a >> b;
+    
+    cout << "operators + , - , * , / , % " << endl;
+    cout << "enter operator " << endl;
+    
+    char key;
+    cin >> key;  
+    
+    switch (key) {
+        case '+': 
+            cout << "sum = " << a + b << endl;
+            break;
+        case '-': 
+            cout << "substract = " << a - b << endl;
+            break;
+        case '*': 
+            cout << "multiply = " << a * b << endl;
+            break;
+        case '/':
+            if (b != 0) {  // Important: check for division by zero
+                cout << "divide = " << a / b << endl;
+            } else {
+                cout << "Error: Division by zero!" << endl;
+            }
+            break;
+        case '%': 
+            if (b != 0) {  // Important: check for modulus by zero
+                cout << "remainder = " << a % b << endl;
+            } else {
+                cout << "Error: Modulus by zero!" << endl;
+            }
+            break;
+        default: 
+            cout << "you entered not valid operator" << endl;
+    }
+    return 0;
+}
